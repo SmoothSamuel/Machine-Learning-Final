@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local training data and archives
+data/
+mrlEyes_2018_01/
+*.zip
+
+# Personal game state
+highscore.txt
+
+# Machine-specific VS Code interpreter selection
+.vscode/settings.json

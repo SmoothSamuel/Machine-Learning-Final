@@ -1,0 +1,5 @@
+mediapipe==0.10.21
+opencv-python==4.10.0.84
+numpy==1.26.4
+pygame>=2.5,<3
+torch==2.2.2
